@@ -1,0 +1,42 @@
+[
+  {
+    "id": "q1",
+    "question": "How many days does Fake Co. allow for returns?",
+    "expected_keywords": ["30", "days"]
+  },
+  {
+    "id": "q2",
+    "question": "What email is used to start an RMA?",
+    "expected_keywords": ["returns@fakeco.example"]
+  },
+  {
+    "id": "q3",
+    "question": "What is the standard warranty length?",
+    "expected_keywords": ["12", "months"]
+  },
+  {
+    "id": "q4",
+    "question": "What is the unit price of FK-LED-100?",
+    "expected_keywords": ["42.50", "FK-LED-100"]
+  },
+  {
+    "id": "q5",
+    "question": "What Incoterms apply to quotation Q-2026-0042?",
+    "expected_keywords": ["FOB", "Hong Kong"]
+  },
+  {
+    "id": "q6",
+    "question": "What is the payment term on the quotation?",
+    "expected_keywords": ["Net 30"]
+  },
+  {
+    "id": "q7",
+    "question": "Which items are non-returnable?",
+    "expected_keywords": ["engraved", "consumables"]
+  },
+  {
+    "id": "q8",
+    "question": "What is the lead time after deposit?",
+    "expected_keywords": ["21", "calendar"]
+  }
+]

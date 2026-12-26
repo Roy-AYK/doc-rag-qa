@@ -1,5 +1,7 @@
 # doc-rag-qa
 
+> **已合併：** 呢個 repo 已併入 [Roy-AYK/document-ai-platform](https://github.com/Roy-AYK/document-ai-platform)。請用新 repo 做 RAG ingest／ask、evals 同 HITL pipeline。
+
 面試用 **RAG** mini-project：文件 ingest → chunk → embed → Chroma → `ask` 回傳答案＋**來源引用**＋小型 eval。
 
 ## Pipeline
